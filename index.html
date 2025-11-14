@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Random User Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Random User Generator</h1>
+      <p>Fetch random user data from a public API using JavaScript fetch().</p>
+    </header>
+
+    <section class="controls">
+      <label for="gender-select">Filter by gender:</label>
+      <select id="gender-select">
+        <option value="">Any</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <button id="generate-btn">Generate User</button>
+    </section>
+
+    <section id="user-card" class="user-card hidden">
+      <img id="user-image" src="" alt="User picture" />
+      <div class="user-info">
+        <h2 id="user-name"></h2>
+        <p><strong>Email:</strong> <span id="user-email"></span></p>
+        <p><strong>Phone:</strong> <span id="user-phone"></span></p>
+        <p><strong>Location:</strong> <span id="user-location"></span></p>
+      </div>
+    </section>
+
+    <p id="status-message" class="status-message"></p>
+
+    <footer>
+      <p>
+        Data from
+        <a href="https://randomuser.me/" target="_blank" rel="noopener noreferrer">
+          randomuser.me API
+        </a>
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
